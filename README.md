@@ -8,7 +8,7 @@
 ---
 
 ### 👨‍💻 About Me
-I am a **Backend & Full-Stack Developer** and **Technical Mentor** passionate about architecting scalable web applications, robust RESTful APIs, and efficient database systems. Beyond writing code, I actively mentor university students in software engineering and author structured web development modules.
+I am a **Backend with capability to Full-Stack Developer** and **Technical Mentor** passionate about architecting scalable web applications, robust RESTful APIs, and efficient database systems. Beyond writing code, I actively mentor university students in software engineering and author structured web development modules.
 
 - 🔭 **Currently working on:** Scalable backend architectures, SaaS platforms, and full-stack web applications.
 - 🌱 **Currently exploring:** Cross-platform mobile development (**Flutter**) and **Web3 / Blockchain** ecosystems.
