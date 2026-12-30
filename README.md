@@ -6,8 +6,8 @@
 <sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=misnosugianto48&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=misnosugianto48&mode=dark&v=2026-11-11" width="100%" alt="About Misnooo: Back-End Developer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=misnosugianto48&mode=light&v=2026-12-12" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=misnosugianto48&mode=dark&v=2026-12-11" width="100%" alt="About Misnooo: Back-End Developer" />
 </picture>
 
 <a href="https://github.com/misnosugianto48/macvis-ai-partner"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=misnosugianto48&i=0&r=macvis-ai-partner&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=misnosugianto48&i=0&r=macvis-ai-partner&mode=dark&v=2026-11-11" width="49%" alt="macvis-ai-partner: " /></picture></a> <a href="https://github.com/misnosugianto48/Forum-API"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=misnosugianto48&i=1&r=Forum-API&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=misnosugianto48&i=1&r=Forum-API&mode=dark&v=2026-11-11" width="49%" alt="Forum-API: Submission Dicoding Back End Expert" /></picture></a>
